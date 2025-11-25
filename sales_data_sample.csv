@@ -1,0 +1,301 @@
+order_id,order_date,customer_id,product,category,quantity,unit_price,revenue,city,region,payment_method
+O0001,2023-04-13,C048,T-Shirt,Apparel,5,999,4995,Chennai,South,UPI
+O0002,2023-12-15,C008,Cap,Accessories,4,799,3196,Pune,West,Credit Card
+O0003,2023-09-28,C017,Jeans,Apparel,3,1999,5997,Mumbai,West,UPI
+O0004,2023-04-17,C048,Socks,Apparel,1,1299,1299,Jaipur,North,UPI
+O0005,2023-03-13,C059,Jacket,Apparel,4,799,3196,Bengaluru,South,UPI
+O0006,2023-07-08,C086,Watch,Accessories,3,499,1497,Kolkata,East,UPI
+O0007,2023-01-21,C051,Jacket,Apparel,5,1299,6495,Pune,West,Debit Card
+O0008,2023-04-13,C027,Jeans,Apparel,3,1299,3897,Delhi,North,UPI
+O0009,2023-05-02,C021,Cap,Accessories,2,1499,2998,Chennai,South,Credit Card
+O0010,2023-08-03,C028,Jacket,Apparel,1,1499,1499,Kolkata,East,Cash
+O0011,2023-11-27,C069,Jacket,Apparel,1,1999,1999,Jaipur,North,Debit Card
+O0012,2023-03-29,C061,Cap,Accessories,4,999,3996,Delhi,North,Debit Card
+O0013,2023-04-10,C004,Cap,Accessories,3,999,2997,Delhi,North,Debit Card
+O0014,2023-12-26,C064,Socks,Apparel,3,999,2997,Pune,West,Debit Card
+O0015,2023-06-01,C017,Jacket,Apparel,1,499,499,Hyderabad,South,Cash
+O0016,2023-05-11,C092,Shoes,Footwear,4,1499,5996,Mumbai,West,Cash
+O0017,2023-05-30,C046,Jacket,Apparel,5,1499,7495,Chennai,South,Cash
+O0018,2023-11-05,C006,Cap,Accessories,5,799,3995,Pune,West,UPI
+O0019,2023-09-15,C105,Shoes,Footwear,3,1499,4497,Jaipur,North,UPI
+O0020,2023-12-10,C024,Socks,Apparel,5,1299,6495,Hyderabad,South,UPI
+O0021,2023-10-21,C113,Cap,Accessories,5,1299,6495,Mumbai,West,Credit Card
+O0022,2023-07-11,C095,Jeans,Apparel,5,1999,9995,Bengaluru,South,Debit Card
+O0023,2023-10-04,C060,Watch,Accessories,3,499,1497,Pune,West,Debit Card
+O0024,2023-06-10,C116,Socks,Apparel,1,1999,1999,Jaipur,North,UPI
+O0025,2023-11-10,C085,Watch,Accessories,5,1499,7495,Pune,West,Credit Card
+O0026,2023-01-22,C067,Jeans,Apparel,1,999,999,Hyderabad,South,Cash
+O0027,2023-09-10,C025,Bag,Accessories,2,1999,3998,Mumbai,West,Credit Card
+O0028,2023-08-24,C095,Bag,Accessories,2,1299,2598,Hyderabad,South,Credit Card
+O0029,2023-12-11,C067,Watch,Accessories,2,999,1998,Jaipur,North,Credit Card
+O0030,2023-02-18,C032,Cap,Accessories,2,1999,3998,Kolkata,East,Debit Card
+O0031,2023-02-28,C027,Jacket,Apparel,2,1299,2598,Kolkata,East,Credit Card
+O0032,2023-06-19,C002,Bag,Accessories,2,999,1998,Hyderabad,South,Credit Card
+O0033,2023-07-07,C017,T-Shirt,Apparel,2,1999,3998,Jaipur,North,UPI
+O0034,2023-09-28,C009,Bag,Accessories,1,499,499,Hyderabad,South,Credit Card
+O0035,2023-07-09,C118,Jeans,Apparel,3,799,2397,Bengaluru,South,Credit Card
+O0036,2023-06-24,C042,Watch,Accessories,5,1299,6495,Mumbai,West,UPI
+O0037,2023-02-20,C099,Shoes,Footwear,2,1299,2598,Jaipur,North,UPI
+O0038,2023-12-30,C025,Bag,Accessories,2,1499,2998,Kolkata,East,Debit Card
+O0039,2023-02-24,C060,Cap,Accessories,5,499,2495,Delhi,North,Debit Card
+O0040,2023-09-01,C007,Cap,Accessories,2,499,998,Chennai,South,Credit Card
+O0041,2023-11-16,C036,Jeans,Apparel,1,499,499,Chennai,South,Cash
+O0042,2023-05-11,C020,Watch,Accessories,5,799,3995,Delhi,North,Credit Card
+O0043,2023-11-03,C008,Jeans,Apparel,1,499,499,Hyderabad,South,UPI
+O0044,2023-05-15,C115,Watch,Accessories,4,1999,7996,Pune,West,Debit Card
+O0045,2023-01-21,C098,Watch,Accessories,4,799,3196,Chennai,South,Credit Card
+O0046,2023-11-25,C032,Shoes,Footwear,2,1299,2598,Delhi,North,Debit Card
+O0047,2023-06-16,C025,Watch,Accessories,3,799,2397,Jaipur,North,Credit Card
+O0048,2023-10-01,C063,Socks,Apparel,2,499,998,Chennai,South,Debit Card
+O0049,2023-03-30,C022,Shoes,Footwear,5,1999,9995,Hyderabad,South,UPI
+O0050,2023-11-12,C058,T-Shirt,Apparel,2,499,998,Chennai,South,Debit Card
+O0051,2023-01-14,C052,Socks,Apparel,1,1999,1999,Pune,West,UPI
+O0052,2023-08-30,C070,Jeans,Apparel,2,1299,2598,Delhi,North,UPI
+O0053,2023-09-22,C060,Cap,Accessories,3,1499,4497,Pune,West,Debit Card
+O0054,2023-12-12,C097,Bag,Accessories,5,999,4995,Chennai,South,UPI
+O0055,2023-02-22,C060,T-Shirt,Apparel,5,799,3995,Hyderabad,South,Credit Card
+O0056,2023-12-06,C108,Cap,Accessories,4,1499,5996,Mumbai,West,Credit Card
+O0057,2023-04-02,C103,Socks,Apparel,5,499,2495,Chennai,South,Cash
+O0058,2023-09-21,C006,Watch,Accessories,4,499,1996,Hyderabad,South,Debit Card
+O0059,2023-02-04,C096,Socks,Apparel,5,1499,7495,Kolkata,East,UPI
+O0060,2023-07-25,C094,Cap,Accessories,4,799,3196,Pune,West,UPI
+O0061,2023-03-22,C055,Jeans,Apparel,3,799,2397,Hyderabad,South,UPI
+O0062,2023-02-19,C016,Shoes,Footwear,4,499,1996,Pune,West,UPI
+O0063,2023-12-26,C114,Jeans,Apparel,5,1999,9995,Hyderabad,South,Credit Card
+O0064,2023-01-02,C106,Watch,Accessories,4,1499,5996,Chennai,South,UPI
+O0065,2023-02-23,C017,Shoes,Footwear,3,799,2397,Kolkata,East,Debit Card
+O0066,2023-04-16,C092,Jacket,Apparel,3,1299,3897,Jaipur,North,Cash
+O0067,2023-09-17,C055,Cap,Accessories,2,1999,3998,Hyderabad,South,Debit Card
+O0068,2023-11-06,C101,Jacket,Apparel,2,799,1598,Chennai,South,Debit Card
+O0069,2023-07-10,C117,Socks,Apparel,2,1999,3998,Bengaluru,South,Debit Card
+O0070,2023-08-06,C012,Socks,Apparel,1,799,799,Jaipur,North,Cash
+O0071,2023-02-13,C001,Jacket,Apparel,5,999,4995,Pune,West,UPI
+O0072,2023-06-11,C001,Shoes,Footwear,2,1299,2598,Delhi,North,UPI
+O0073,2023-07-21,C096,T-Shirt,Apparel,2,499,998,Bengaluru,South,Cash
+O0074,2023-09-27,C104,Watch,Accessories,1,1499,1499,Delhi,North,Cash
+O0075,2023-12-17,C117,T-Shirt,Apparel,5,1999,9995,Bengaluru,South,Cash
+O0076,2023-10-31,C016,Bag,Accessories,1,1499,1499,Delhi,North,Credit Card
+O0077,2023-09-28,C103,Jeans,Apparel,5,1499,7495,Chennai,South,Credit Card
+O0078,2023-08-03,C022,Shoes,Footwear,5,799,3995,Delhi,North,Cash
+O0079,2023-09-09,C119,Bag,Accessories,5,1299,6495,Pune,West,Cash
+O0080,2023-07-09,C076,Watch,Accessories,3,799,2397,Hyderabad,South,UPI
+O0081,2023-10-23,C016,Jeans,Apparel,2,499,998,Bengaluru,South,UPI
+O0082,2023-08-01,C101,T-Shirt,Apparel,3,1499,4497,Jaipur,North,Credit Card
+O0083,2023-07-27,C029,Socks,Apparel,1,999,999,Kolkata,East,UPI
+O0084,2023-08-25,C069,Watch,Accessories,4,499,1996,Jaipur,North,UPI
+O0085,2023-12-04,C094,Cap,Accessories,1,1299,1299,Chennai,South,UPI
+O0086,2023-02-22,C069,T-Shirt,Apparel,4,499,1996,Chennai,South,Credit Card
+O0087,2023-10-07,C016,Bag,Accessories,4,999,3996,Hyderabad,South,Cash
+O0088,2023-08-05,C090,Watch,Accessories,2,1299,2598,Mumbai,West,Credit Card
+O0089,2023-09-09,C039,Jacket,Apparel,5,1999,9995,Kolkata,East,Cash
+O0090,2023-07-07,C033,Jacket,Apparel,4,499,1996,Mumbai,West,UPI
+O0091,2023-02-10,C023,Bag,Accessories,5,499,2495,Delhi,North,Debit Card
+O0092,2023-06-06,C010,Cap,Accessories,2,499,998,Kolkata,East,UPI
+O0093,2023-01-15,C100,Jeans,Apparel,5,1299,6495,Pune,West,UPI
+O0094,2023-10-28,C052,Jacket,Apparel,2,1299,2598,Mumbai,West,Debit Card
+O0095,2023-03-06,C019,Bag,Accessories,2,499,998,Delhi,North,Debit Card
+O0096,2023-12-11,C096,Cap,Accessories,2,999,1998,Mumbai,West,Cash
+O0097,2023-11-23,C069,Cap,Accessories,1,799,799,Delhi,North,UPI
+O0098,2023-01-09,C004,Watch,Accessories,5,799,3995,Bengaluru,South,Credit Card
+O0099,2023-12-10,C113,Jeans,Apparel,2,799,1598,Pune,West,Credit Card
+O0100,2023-05-09,C032,Cap,Accessories,4,999,3996,Kolkata,East,Credit Card
+O0101,2023-05-16,C084,Jeans,Apparel,3,999,2997,Hyderabad,South,UPI
+O0102,2023-03-04,C050,Bag,Accessories,4,1999,7996,Bengaluru,South,UPI
+O0103,2023-05-19,C033,Shoes,Footwear,3,1499,4497,Chennai,South,Debit Card
+O0104,2023-03-22,C061,Socks,Apparel,1,799,799,Bengaluru,South,Debit Card
+O0105,2023-06-12,C043,Jeans,Apparel,3,1999,5997,Pune,West,Debit Card
+O0106,2023-10-16,C012,Socks,Apparel,5,799,3995,Jaipur,North,Credit Card
+O0107,2023-09-18,C065,Watch,Accessories,3,1499,4497,Pune,West,Debit Card
+O0108,2023-08-19,C040,Bag,Accessories,1,799,799,Chennai,South,Credit Card
+O0109,2023-02-10,C043,Jeans,Apparel,2,1499,2998,Delhi,North,UPI
+O0110,2023-01-28,C029,Socks,Apparel,4,499,1996,Mumbai,West,Debit Card
+O0111,2023-05-15,C012,Jacket,Apparel,5,1499,7495,Jaipur,North,Debit Card
+O0112,2023-07-20,C115,Shoes,Footwear,2,1499,2998,Bengaluru,South,Debit Card
+O0113,2023-11-24,C035,Watch,Accessories,2,999,1998,Mumbai,West,UPI
+O0114,2023-09-25,C090,Bag,Accessories,1,1499,1499,Mumbai,West,Credit Card
+O0115,2023-02-02,C026,Socks,Apparel,5,999,4995,Kolkata,East,Cash
+O0116,2023-02-17,C090,Jeans,Apparel,2,499,998,Jaipur,North,UPI
+O0117,2023-03-03,C115,Watch,Accessories,2,1999,3998,Jaipur,North,Debit Card
+O0118,2023-08-04,C007,Watch,Accessories,1,1499,1499,Hyderabad,South,Credit Card
+O0119,2023-10-20,C058,Cap,Accessories,4,499,1996,Jaipur,North,Debit Card
+O0120,2023-04-09,C114,Bag,Accessories,5,999,4995,Mumbai,West,Debit Card
+O0121,2023-06-21,C075,Cap,Accessories,5,1299,6495,Pune,West,Cash
+O0122,2023-12-26,C036,Socks,Apparel,5,799,3995,Bengaluru,South,Debit Card
+O0123,2023-08-02,C021,T-Shirt,Apparel,1,999,999,Jaipur,North,Debit Card
+O0124,2023-02-04,C036,Bag,Accessories,5,799,3995,Hyderabad,South,Cash
+O0125,2023-08-15,C101,Socks,Apparel,2,1999,3998,Hyderabad,South,Debit Card
+O0126,2023-04-11,C024,Shoes,Footwear,1,499,499,Hyderabad,South,Credit Card
+O0127,2023-05-11,C049,Watch,Accessories,3,799,2397,Bengaluru,South,UPI
+O0128,2023-09-14,C112,Socks,Apparel,3,1499,4497,Hyderabad,South,Credit Card
+O0129,2023-01-05,C082,Jeans,Apparel,4,799,3196,Bengaluru,South,Cash
+O0130,2023-08-06,C103,Jeans,Apparel,1,1499,1499,Pune,West,UPI
+O0131,2023-09-12,C012,Shoes,Footwear,5,1999,9995,Chennai,South,Credit Card
+O0132,2023-12-25,C055,Watch,Accessories,1,1499,1499,Jaipur,North,UPI
+O0133,2023-10-10,C023,Jeans,Apparel,5,999,4995,Hyderabad,South,Credit Card
+O0134,2023-07-26,C099,T-Shirt,Apparel,1,1299,1299,Jaipur,North,UPI
+O0135,2023-01-15,C030,Jeans,Apparel,1,1499,1499,Chennai,South,Credit Card
+O0136,2023-12-12,C113,Jacket,Apparel,1,799,799,Hyderabad,South,Cash
+O0137,2023-02-11,C112,Jeans,Apparel,4,1299,5196,Hyderabad,South,UPI
+O0138,2023-06-28,C086,Jeans,Apparel,1,1999,1999,Hyderabad,South,UPI
+O0139,2023-03-04,C059,Socks,Apparel,5,499,2495,Pune,West,Cash
+O0140,2023-12-18,C049,Socks,Apparel,3,999,2997,Pune,West,Credit Card
+O0141,2023-08-19,C012,Shoes,Footwear,4,1299,5196,Chennai,South,Credit Card
+O0142,2023-08-29,C105,Shoes,Footwear,5,1999,9995,Pune,West,Credit Card
+O0143,2023-02-21,C076,Socks,Apparel,3,999,2997,Kolkata,East,Debit Card
+O0144,2023-04-06,C071,Watch,Accessories,1,999,999,Mumbai,West,UPI
+O0145,2023-08-10,C078,Jeans,Apparel,4,1299,5196,Bengaluru,South,Debit Card
+O0146,2023-08-19,C083,Cap,Accessories,4,1999,7996,Chennai,South,UPI
+O0147,2023-08-25,C111,Bag,Accessories,2,799,1598,Pune,West,Debit Card
+O0148,2023-05-23,C069,Socks,Apparel,5,1299,6495,Jaipur,North,UPI
+O0149,2023-06-20,C012,Cap,Accessories,3,1499,4497,Mumbai,West,Debit Card
+O0150,2023-01-29,C052,T-Shirt,Apparel,1,499,499,Hyderabad,South,UPI
+O0151,2023-02-05,C085,Jacket,Apparel,3,1499,4497,Mumbai,West,Credit Card
+O0152,2023-01-13,C053,Watch,Accessories,4,1299,5196,Kolkata,East,Debit Card
+O0153,2023-06-09,C039,Socks,Apparel,1,1999,1999,Mumbai,West,Cash
+O0154,2023-11-23,C053,Jeans,Apparel,5,1999,9995,Jaipur,North,Debit Card
+O0155,2023-07-06,C058,T-Shirt,Apparel,2,499,998,Mumbai,West,Debit Card
+O0156,2023-08-31,C005,Jacket,Apparel,2,999,1998,Chennai,South,Credit Card
+O0157,2023-03-27,C087,Bag,Accessories,3,1999,5997,Bengaluru,South,Credit Card
+O0158,2023-10-11,C107,Jacket,Apparel,5,499,2495,Jaipur,North,Debit Card
+O0159,2023-03-07,C018,Jacket,Apparel,3,1499,4497,Jaipur,North,Cash
+O0160,2023-06-19,C009,Shoes,Footwear,4,1499,5996,Hyderabad,South,Debit Card
+O0161,2023-02-14,C058,Shoes,Footwear,2,799,1598,Jaipur,North,Credit Card
+O0162,2023-03-03,C017,Socks,Apparel,4,799,3196,Pune,West,Debit Card
+O0163,2023-05-14,C102,Jeans,Apparel,5,999,4995,Chennai,South,Credit Card
+O0164,2023-10-11,C040,Bag,Accessories,5,799,3995,Bengaluru,South,Debit Card
+O0165,2023-01-28,C009,Jeans,Apparel,2,499,998,Bengaluru,South,UPI
+O0166,2023-04-18,C027,Bag,Accessories,2,999,1998,Mumbai,West,Credit Card
+O0167,2023-02-13,C066,Jacket,Apparel,2,999,1998,Hyderabad,South,Cash
+O0168,2023-12-06,C029,T-Shirt,Apparel,5,499,2495,Jaipur,North,Cash
+O0169,2023-10-13,C038,Shoes,Footwear,5,999,4995,Kolkata,East,Debit Card
+O0170,2023-11-27,C008,Watch,Accessories,3,1999,5997,Chennai,South,Cash
+O0171,2023-05-08,C065,Jacket,Apparel,5,1999,9995,Delhi,North,Debit Card
+O0172,2023-12-14,C017,Socks,Apparel,4,499,1996,Pune,West,Credit Card
+O0173,2023-08-19,C045,Jacket,Apparel,1,999,999,Pune,West,Debit Card
+O0174,2023-07-09,C036,Socks,Apparel,4,1499,5996,Jaipur,North,Debit Card
+O0175,2023-08-13,C031,Shoes,Footwear,4,999,3996,Kolkata,East,Cash
+O0176,2023-10-10,C061,Jeans,Apparel,3,799,2397,Delhi,North,Credit Card
+O0177,2023-05-01,C054,Jacket,Apparel,4,1299,5196,Hyderabad,South,Debit Card
+O0178,2023-04-26,C074,Watch,Accessories,3,999,2997,Chennai,South,Cash
+O0179,2023-08-21,C019,Bag,Accessories,2,1999,3998,Kolkata,East,Cash
+O0180,2023-09-16,C045,T-Shirt,Apparel,3,1499,4497,Delhi,North,Cash
+O0181,2023-12-25,C114,Jacket,Apparel,5,1999,9995,Chennai,South,UPI
+O0182,2023-07-17,C058,T-Shirt,Apparel,4,799,3196,Kolkata,East,Cash
+O0183,2023-05-17,C092,T-Shirt,Apparel,4,499,1996,Kolkata,East,Credit Card
+O0184,2023-11-14,C105,Jacket,Apparel,5,999,4995,Jaipur,North,UPI
+O0185,2023-06-14,C003,Jacket,Apparel,1,799,799,Delhi,North,Cash
+O0186,2023-08-13,C092,T-Shirt,Apparel,5,1999,9995,Hyderabad,South,Credit Card
+O0187,2023-11-03,C063,Socks,Apparel,1,1999,1999,Mumbai,West,Cash
+O0188,2023-08-22,C113,T-Shirt,Apparel,4,1499,5996,Kolkata,East,Debit Card
+O0189,2023-06-21,C056,Bag,Accessories,1,1299,1299,Bengaluru,South,Credit Card
+O0190,2023-06-01,C038,Jacket,Apparel,1,799,799,Jaipur,North,Debit Card
+O0191,2023-11-11,C006,Cap,Accessories,5,1999,9995,Hyderabad,South,Cash
+O0192,2023-06-09,C044,Watch,Accessories,2,1299,2598,Chennai,South,Credit Card
+O0193,2023-04-06,C032,Shoes,Footwear,5,999,4995,Chennai,South,Credit Card
+O0194,2023-08-21,C061,Cap,Accessories,5,1299,6495,Mumbai,West,UPI
+O0195,2023-06-29,C080,Bag,Accessories,5,499,2495,Chennai,South,Debit Card
+O0196,2023-04-23,C075,T-Shirt,Apparel,5,499,2495,Mumbai,West,UPI
+O0197,2023-11-14,C101,Jeans,Apparel,4,1499,5996,Bengaluru,South,Cash
+O0198,2023-02-21,C099,Socks,Apparel,4,1999,7996,Kolkata,East,Credit Card
+O0199,2023-09-25,C020,Cap,Accessories,3,1499,4497,Kolkata,East,Credit Card
+O0200,2023-10-22,C018,Cap,Accessories,1,1499,1499,Kolkata,East,Cash
+O0201,2023-04-23,C049,Bag,Accessories,1,999,999,Mumbai,West,UPI
+O0202,2023-04-11,C117,Watch,Accessories,1,1499,1499,Bengaluru,South,Debit Card
+O0203,2023-04-23,C016,Bag,Accessories,3,1299,3897,Chennai,South,Cash
+O0204,2023-03-22,C075,Socks,Apparel,1,1499,1499,Jaipur,North,UPI
+O0205,2023-07-06,C074,Jeans,Apparel,4,1999,7996,Jaipur,North,Credit Card
+O0206,2023-04-23,C024,Watch,Accessories,4,499,1996,Bengaluru,South,Debit Card
+O0207,2023-01-02,C117,Watch,Accessories,4,1999,7996,Delhi,North,Cash
+O0208,2023-05-10,C092,Jacket,Apparel,2,1499,2998,Bengaluru,South,Cash
+O0209,2023-08-08,C090,Bag,Accessories,4,799,3196,Hyderabad,South,Cash
+O0210,2023-02-23,C060,Watch,Accessories,2,999,1998,Delhi,North,UPI
+O0211,2023-12-09,C028,Watch,Accessories,2,1999,3998,Hyderabad,South,UPI
+O0212,2023-08-12,C101,Jeans,Apparel,4,999,3996,Pune,West,Cash
+O0213,2023-08-13,C100,Jeans,Apparel,1,799,799,Mumbai,West,Debit Card
+O0214,2023-05-06,C118,Jeans,Apparel,3,1499,4497,Chennai,South,UPI
+O0215,2023-05-10,C073,Jacket,Apparel,1,499,499,Bengaluru,South,Cash
+O0216,2023-02-22,C117,Jacket,Apparel,1,1299,1299,Jaipur,North,Credit Card
+O0217,2023-06-21,C077,Shoes,Footwear,4,1999,7996,Mumbai,West,Debit Card
+O0218,2023-08-06,C112,Jeans,Apparel,4,1299,5196,Pune,West,UPI
+O0219,2023-06-09,C013,T-Shirt,Apparel,5,499,2495,Kolkata,East,Debit Card
+O0220,2023-07-17,C006,Jacket,Apparel,3,999,2997,Bengaluru,South,UPI
+O0221,2023-09-04,C115,Jeans,Apparel,2,499,998,Pune,West,Cash
+O0222,2023-11-20,C047,Cap,Accessories,5,999,4995,Bengaluru,South,UPI
+O0223,2023-07-22,C066,Watch,Accessories,1,999,999,Chennai,South,Credit Card
+O0224,2023-07-03,C056,Bag,Accessories,2,1299,2598,Kolkata,East,Cash
+O0225,2023-05-03,C109,Bag,Accessories,2,1999,3998,Mumbai,West,Debit Card
+O0226,2023-09-12,C119,Cap,Accessories,5,499,2495,Mumbai,West,Cash
+O0227,2023-10-21,C118,Watch,Accessories,1,1999,1999,Chennai,South,Cash
+O0228,2023-10-07,C018,Jacket,Apparel,1,499,499,Chennai,South,UPI
+O0229,2023-11-21,C011,T-Shirt,Apparel,1,1299,1299,Bengaluru,South,Debit Card
+O0230,2023-04-08,C026,Socks,Apparel,5,1999,9995,Delhi,North,Credit Card
+O0231,2023-07-17,C086,Jacket,Apparel,1,999,999,Chennai,South,Credit Card
+O0232,2023-08-28,C027,Jacket,Apparel,3,1999,5997,Mumbai,West,UPI
+O0233,2023-05-24,C077,Jeans,Apparel,1,999,999,Chennai,South,Cash
+O0234,2023-04-07,C098,Watch,Accessories,1,999,999,Chennai,South,Credit Card
+O0235,2023-07-20,C099,Jeans,Apparel,1,1499,1499,Delhi,North,Credit Card
+O0236,2023-05-04,C021,Watch,Accessories,1,499,499,Mumbai,West,Cash
+O0237,2023-07-06,C081,T-Shirt,Apparel,4,1299,5196,Hyderabad,South,UPI
+O0238,2023-11-22,C095,Jeans,Apparel,5,499,2495,Kolkata,East,UPI
+O0239,2023-12-15,C102,Bag,Accessories,5,999,4995,Mumbai,West,Cash
+O0240,2023-09-16,C053,Watch,Accessories,3,1499,4497,Bengaluru,South,Credit Card
+O0241,2023-05-28,C053,Cap,Accessories,5,499,2495,Mumbai,West,UPI
+O0242,2023-09-09,C074,T-Shirt,Apparel,5,1299,6495,Bengaluru,South,UPI
+O0243,2023-12-12,C083,Jeans,Apparel,2,1299,2598,Jaipur,North,Debit Card
+O0244,2023-05-27,C085,Cap,Accessories,1,1999,1999,Mumbai,West,UPI
+O0245,2023-05-28,C110,Jeans,Apparel,1,1499,1499,Delhi,North,Debit Card
+O0246,2023-12-18,C051,Jeans,Apparel,1,999,999,Chennai,South,Cash
+O0247,2023-07-18,C077,Socks,Apparel,5,1299,6495,Pune,West,Cash
+O0248,2023-11-04,C062,T-Shirt,Apparel,4,1499,5996,Bengaluru,South,Debit Card
+O0249,2023-05-08,C113,Socks,Apparel,1,999,999,Pune,West,Cash
+O0250,2023-02-08,C092,T-Shirt,Apparel,2,499,998,Kolkata,East,Credit Card
+O0251,2023-12-04,C034,Watch,Accessories,2,1499,2998,Mumbai,West,Debit Card
+O0252,2023-12-26,C050,Jacket,Apparel,3,499,1497,Mumbai,West,Cash
+O0253,2023-05-09,C065,Shoes,Footwear,4,799,3196,Delhi,North,UPI
+O0254,2023-09-24,C005,Socks,Apparel,4,1299,5196,Delhi,North,Cash
+O0255,2023-05-31,C057,Jacket,Apparel,3,1299,3897,Hyderabad,South,Credit Card
+O0256,2023-10-25,C112,T-Shirt,Apparel,1,1999,1999,Chennai,South,Debit Card
+O0257,2023-04-09,C085,Jacket,Apparel,5,1499,7495,Hyderabad,South,UPI
+O0258,2023-09-20,C075,T-Shirt,Apparel,2,999,1998,Chennai,South,Credit Card
+O0259,2023-09-09,C103,Jacket,Apparel,3,499,1497,Mumbai,West,Credit Card
+O0260,2023-05-24,C098,Jeans,Apparel,4,1299,5196,Bengaluru,South,UPI
+O0261,2023-12-12,C098,Socks,Apparel,2,1299,2598,Mumbai,West,Cash
+O0262,2023-04-22,C030,Jeans,Apparel,2,1499,2998,Delhi,North,Cash
+O0263,2023-03-01,C051,Watch,Accessories,3,1999,5997,Chennai,South,Debit Card
+O0264,2023-01-02,C052,Shoes,Footwear,2,999,1998,Chennai,South,UPI
+O0265,2023-10-31,C038,Bag,Accessories,1,799,799,Pune,West,Debit Card
+O0266,2023-09-11,C088,Cap,Accessories,1,1499,1499,Delhi,North,UPI
+O0267,2023-05-20,C030,Socks,Apparel,4,1499,5996,Delhi,North,Cash
+O0268,2023-02-06,C051,Bag,Accessories,2,1299,2598,Kolkata,East,Credit Card
+O0269,2023-06-09,C005,Jacket,Apparel,1,1499,1499,Jaipur,North,UPI
+O0270,2023-01-09,C004,Shoes,Footwear,5,1299,6495,Pune,West,Cash
+O0271,2023-08-21,C056,T-Shirt,Apparel,2,1999,3998,Delhi,North,Debit Card
+O0272,2023-04-09,C074,Socks,Apparel,1,1999,1999,Jaipur,North,Credit Card
+O0273,2023-05-27,C084,Jeans,Apparel,1,1499,1499,Hyderabad,South,Debit Card
+O0274,2023-10-31,C034,Socks,Apparel,5,799,3995,Bengaluru,South,Credit Card
+O0275,2023-07-27,C066,Cap,Accessories,5,499,2495,Kolkata,East,UPI
+O0276,2023-05-11,C107,Watch,Accessories,5,1499,7495,Kolkata,East,UPI
+O0277,2023-06-01,C112,Cap,Accessories,3,1499,4497,Jaipur,North,UPI
+O0278,2023-02-23,C115,Socks,Apparel,3,999,2997,Hyderabad,South,UPI
+O0279,2023-04-30,C023,Jeans,Apparel,1,1499,1499,Hyderabad,South,UPI
+O0280,2023-06-10,C118,Socks,Apparel,3,499,1497,Pune,West,UPI
+O0281,2023-04-26,C104,Cap,Accessories,4,1499,5996,Delhi,North,Credit Card
+O0282,2023-03-16,C056,Jeans,Apparel,4,999,3996,Pune,West,Cash
+O0283,2023-04-23,C067,Jeans,Apparel,1,499,499,Kolkata,East,Credit Card
+O0284,2023-04-14,C027,Jacket,Apparel,3,1499,4497,Mumbai,West,Credit Card
+O0285,2023-12-06,C032,Jeans,Apparel,5,1499,7495,Jaipur,North,Credit Card
+O0286,2023-09-11,C061,Jeans,Apparel,2,1499,2998,Chennai,South,Credit Card
+O0287,2023-08-15,C051,Jacket,Apparel,2,499,998,Pune,West,Debit Card
+O0288,2023-04-22,C021,Jacket,Apparel,3,1499,4497,Kolkata,East,Credit Card
+O0289,2023-04-09,C082,Socks,Apparel,5,1499,7495,Mumbai,West,Credit Card
+O0290,2023-06-02,C042,Socks,Apparel,4,999,3996,Kolkata,East,Cash
+O0291,2023-12-15,C022,T-Shirt,Apparel,5,799,3995,Delhi,North,Debit Card
+O0292,2023-12-04,C070,T-Shirt,Apparel,5,1499,7495,Delhi,North,UPI
+O0293,2023-07-13,C005,Socks,Apparel,1,1999,1999,Kolkata,East,Debit Card
+O0294,2023-11-06,C012,T-Shirt,Apparel,1,799,799,Jaipur,North,Credit Card
+O0295,2023-06-12,C046,Watch,Accessories,2,799,1598,Delhi,North,Debit Card
+O0296,2023-07-27,C049,Cap,Accessories,2,799,1598,Hyderabad,South,Cash
+O0297,2023-06-18,C045,Cap,Accessories,2,799,1598,Kolkata,East,Credit Card
+O0298,2023-06-10,C073,Socks,Apparel,3,1299,3897,Pune,West,Debit Card
+O0299,2023-03-09,C047,Bag,Accessories,2,499,998,Hyderabad,South,Credit Card
+O0300,2023-10-16,C086,Socks,Apparel,1,499,499,Jaipur,North,UPI
